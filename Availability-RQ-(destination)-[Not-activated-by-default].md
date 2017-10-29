@@ -1,3 +1,4 @@
+```python
 from __future__ import print_function
 import time
 import hashlib
@@ -31,3 +32,5 @@ try:
     pprint(api_response)
 except ApiException as e:
     print("Exception when calling StatusApi->status: %s\n" % e)
+
+```
