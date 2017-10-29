@@ -27,10 +27,11 @@ try:
     # Hotel Availability Request
     occupancy = bookingapi.ApiOccupancy(rooms=1, adults=1, children=0)
     stay = bookingapi.ApiStay(check_in="2017-11-15", check_out="2017-11-20")
-    hotels = bookingapi.ApiHotels(hotel=[271])
+    hotels = bookingapi.ApiHotelsFilter(hotel=[1, 271])
     availRQ = bookingapi.AvailabilityRQ(stay=stay, occupancies=[occupancy], hotels=hotels)
-    api_response = api_instance.availability_with_http_info(version, availRQ)
+    api_response = api_instance.availability(version, availRQ)
     pprint(api_response)
 except ApiException as e:
     print("Exception when calling StatusApi->status: %s\n" % e)
+
 ```
