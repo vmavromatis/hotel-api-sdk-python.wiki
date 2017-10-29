@@ -27,7 +27,7 @@ try:
     # Hotel Availability Request
     occupancy = bookingapi.ApiOccupancy(rooms=1, adults=1, children=0)
     stay = bookingapi.ApiStay(check_in="2017-11-15", check_out="2017-11-20")
-    hotels = bookingapi.ApiHotelsFilter(hotel=[1, 271])
+    hotels = bookingapi.ApiHotelsFilter(hotel=[1, 271], included=True)
     availRQ = bookingapi.AvailabilityRQ(stay=stay, occupancies=[occupancy], hotels=hotels)
     api_response = api_instance.availability(version, availRQ)
     pprint(api_response)
