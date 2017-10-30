@@ -2,6 +2,7 @@
 from __future__ import print_function
 import time
 import hashlib
+import json
 import bookingapi
 from bookingapi.rest import ApiException
 from pprint import pprint
