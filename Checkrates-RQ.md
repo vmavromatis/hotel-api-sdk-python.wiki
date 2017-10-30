@@ -30,6 +30,8 @@ try:
     api_response = api_instance.check_rate(version, checkrateRQ)
     pprint(api_response)
 except ApiException as e:
-    print("Exception when calling StatusApi->status: %s\n" % e)
+    print("Exception when calling CheckratesApi->checkrateRQ: %s\n" % e)
+    print("API error message: %s" % json.loads(e.body)['error']['message'].rstrip("\n"))   # print API error message
+    print("API error code: %s" % json.loads(e.body)['error']['code'].rstrip("\n"))   # print API error code
 
 ```
