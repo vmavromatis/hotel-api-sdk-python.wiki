@@ -24,7 +24,7 @@ api_instance.api_client.set_default_header('api-key', apiKey)
 api_instance.api_client.set_default_header('x-signature', signature)
 
 try:
-    # Hotel Availability Request
+    # Checkrates Request
     ratekey = bookingapi.ApiRate("InsertRatekeyYouWantToCheckThatYouGotFromAvailabilityRQ")
     checkrateRQ = bookingapi.CheckRateRQ(rooms=[ratekey])
 
