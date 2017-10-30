@@ -2,6 +2,7 @@
 from __future__ import print_function
 import time
 import hashlib
+import json
 import bookingapi
 from bookingapi.rest import ApiException
 from pprint import pprint
@@ -33,5 +34,8 @@ try:
     api_response = api_instance.availability_with_http_info(version, availRQ)
     pprint(api_response)
 except ApiException as e:
-    print("Exception when calling StatusApi->status: %s\n" % e)
+    print("Exception when calling HotelsApi->availRQ: %s\n" % e)
+    print("API error message: %s" % json.loads(e.body)['error']['message'].rstrip("\n"))   # print API error message
+    print("API error code: %s" % json.loads(e.body)['error']['code'].rstrip("\n"))   # print API error code
+
 ```
