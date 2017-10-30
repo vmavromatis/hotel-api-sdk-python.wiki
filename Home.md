@@ -20,6 +20,9 @@ Save the `rate_key` of the room that you desire to book in a variable. Note the 
 - [Checkrates Request](https://github.com/vmavromatis/hotel-api-sdk-python/wiki/Checkrates-RQ)
 ***
 #### STEP 3: Book the hotel with the ratekey you got from above. Depending on the `payment_type` do ONE of the two:
-- [Booking Request - AT_WEB](https://github.com/vmavromatis/hotel-api-sdk-python/wiki/Booking-RQ-(AT_WEB))
-- Booking Request - AT_HOTEL TODO
+- [Booking Request - AT_WEB](https://github.com/vmavromatis/hotel-api-sdk-python/wiki/Booking-RQ-(AT_WEB))*
+- [Booking Request - AT_HOTEL](https://github.com/vmavromatis/hotel-api-sdk-python/wiki/Booking-RQ-(AT_HOTEL))**
+
+_* Note that for this operation the version used is 1.2_  
+_** Note that for this operation the endpoint used is "https://api-secure.test.hotelbeds.com/hotel-api"_
 ***
