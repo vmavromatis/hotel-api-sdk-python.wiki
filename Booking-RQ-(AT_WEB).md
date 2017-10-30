@@ -1,3 +1,4 @@
+```python
 from __future__ import print_function
 import time, hashlib
 import bookingapi
@@ -34,3 +35,5 @@ except ApiException as e:
     print("Exception when calling StatusApi->status: %s\n" % e)    # print full exception
     print("API error message: %s" % json.loads(e.body)['error']['message'].rstrip("\n"))   # print API error message
     print("API error code: %s" % json.loads(e.body)['error']['code'].rstrip("\n"))   # print API error code
+
+```
