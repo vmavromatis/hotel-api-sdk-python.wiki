@@ -25,7 +25,7 @@ api_instance.api_client.set_default_header('x-signature', signature)
 
 
 try:
-    # Hotel Availability Request
+    # Hotel Booking Confirmation Request
     holder = bookingapi.ApiHolder(name="IntegrationTestFirstName", surname="IntegrationTestLastName")
     pax = bookingapi.ApiPax(room_id="1", type="AD", name="Adult Name")
     room = bookingapi.ApiBookingRoom(rate_key="20171114|20171119|W|235|163281|DBL.2Q|GC-PPAT1|AB||1~1~0||N@8A05AD64E97247C28156F727DC8A9B791128", paxes=[pax])
