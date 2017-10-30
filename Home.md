@@ -11,7 +11,7 @@ sudo pip install git+https://github.com/vmavromatis/hotel-api-sdk-python.git --u
 ### STEP 1: Choose ONE of the following operations to search for a hotel.
 
 - 1 [Availability Request using hotels list (RECOMMENDED)](https://github.com/vmavromatis/hotel-api-sdk-python/wiki/Availability-RQ-(hotels))
-- 2 [Availability Request by destination](https://github.com/vmavromatis/hotel-api-sdk-python/wiki/Availability-RQ-(geolocation))
+- 2 [Availability Request by geolocation](https://github.com/vmavromatis/hotel-api-sdk-python/wiki/Availability-RQ-(geolocation))
 - 3 [Availability Request by destination](https://github.com/vmavromatis/hotel-api-sdk-python/wiki/Availability-RQ-(destination)-%5BNot-activated-by-default%5D)
 
 Save the `rate_key` of the room that you desire to book in a variable. Note the `rate_type` for Step 2 and `payment_type` for Step 3.
