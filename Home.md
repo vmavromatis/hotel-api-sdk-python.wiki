@@ -29,3 +29,6 @@ _** Note that for this operation the host path used is "https://api-secure.test.
 ## Post-Booking Operations
 
 - [Booking Detail Request](https://github.com/vmavromatis/hotel-api-sdk-python/wiki/BookingDetail-RQ)
+- Booking List Request
+- Booking Change Request
+- Booking Cancellation
