@@ -23,6 +23,6 @@ Save the `rate_key` of the room that you desire to book in a variable. Note the 
 - [Booking Request - AT_WEB](https://github.com/vmavromatis/hotel-api-sdk-python/wiki/Booking-RQ-(AT_WEB))*
 - [Booking Request - AT_HOTEL](https://github.com/vmavromatis/hotel-api-sdk-python/wiki/Booking-RQ-(AT_HOTEL))**
 
-_* Note that for this operation the version used is 1.2_  
-_** Note that for this operation the endpoint used is "https://api-secure.test.hotelbeds.com/hotel-api"_
+_* Note that for this operation the API version used is 1.2_  
+_** Note that for this operation the host path used is "https://api-secure.test.hotelbeds.com/hotel-api"_
 ***
